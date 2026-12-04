@@ -32,27 +32,27 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-10-31 by Hong Kong Monetary Authority — 17 rates. Updated 2026-11-23.</summary>
+<summary>Table as text: published 2026-11-30 by Hong Kong Monetary Authority — 17 rates. Updated 2026-12-04.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | HKD | reference | 5.516 |
-| CAD | HKD | reference | 5.613 |
-| CHF | HKD | reference | 9.5095 |
-| CNY | HKD | reference | 1.1793 |
-| EUR | HKD | reference | 8.7545 |
-| GBP | HKD | reference | 10.501 |
-| IDR | HKD | reference | 0.00043285 |
-| INR | HKD | reference | 0.0825 |
-| JPY | HKD | reference | 0.049745 |
-| KRW | HKD | reference | 0.005881 |
-| MYR | HKD | reference | 1.93365 |
+| AUD | HKD | reference | 5.1945 |
+| CAD | HKD | reference | 5.4915 |
+| CHF | HKD | reference | 9.3305 |
+| CNY | HKD | reference | 1.17695 |
+| EUR | HKD | reference | 8.5475 |
+| GBP | HKD | reference | 10.239 |
+| IDR | HKD | reference | 0.0004257 |
+| INR | HKD | reference | 0.0845 |
+| JPY | HKD | reference | 0.04901 |
+| KRW | HKD | reference | 0.005894 |
+| MYR | HKD | reference | 1.8997 |
 | PHP | HKD | reference | 0.1285 |
-| SGD | HKD | reference | 6.138 |
-| THB | HKD | reference | 0.23255 |
+| SGD | HKD | reference | 6.0695 |
+| THB | HKD | reference | 0.2317 |
 | TWD | HKD | reference | 0.251 |
-| USD | HKD | reference | 7.8455 |
-| ZAR | HKD | reference | 0.4695 |
+| USD | HKD | reference | 7.831 |
+| ZAR | HKD | reference | 0.451 |
 
 </details>
 
